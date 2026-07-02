@@ -1,5 +1,7 @@
 # ThermalFlow AI Assessment
 
+ThermalFlow AI is a thermal engineering assessment project that combines physics-based heat sink modeling with machine learning surrogates. The goal is to generate a dataset from parameter sweeps, train predictive models for thermal resistance and junction temperature, and illustrate how AI can speed design decisions.
+
 ## Workspace Deliverables
 - `heat_sink_assessment_v1.ipynb` — Jupyter notebook with heat sink model, parameter sweep, dataset generation, ML surrogate modeling, evaluation, and sensitivity analysis.
 - `heat_sink_assessment.py` — Standalone Python script to generate the dataset, train surrogate models, and save metrics.

@@ -7,6 +7,9 @@
 - `assessment_summary.md` — Summary report with assumptions, results, limitations, and improvement opportunities.
 - `assessment_responses.md` — Written responses for agentic AI, workflow AI, AI features, and motivation/ownership.
 - `assessment_runner.py` — Additional script used during notebook development for dataset/model generation and PDF inspection.
+  <img width="1397" height="453" alt="Screenshot 2026-07-02 233448" src="https://github.com/user-attachments/assets/c95b3da6-e971-4426-bb78-7537f8c007b6" />
+<img width="1172" height="643" alt="Screenshot 2026-07-02 233435" src="https://github.com/user-attachments/assets/af05591d-5c21-44a1-a3b4-61d7dae8b4c5" />
+
 
 ## Running the Notebook
 1. Open `heat_sink_assessment_v1.ipynb` in Jupyter or VS Code.
